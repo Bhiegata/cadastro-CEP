@@ -1,0 +1,92 @@
+/*CSS Reset*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /*Color*/
+    background-color: azure;
+    color: black;
+}
+
+div {
+    /*borda*/
+    border: 2px solid rgb(175, 175, 246);
+    box-shadow: 3px 3px 3px rgb(54, 54, 228);
+    border-radius: 15px;
+   
+    /*largura*/
+    width: 40%;
+
+    /*margin*/
+    margin: auto;
+    margin-top: 5em;
+
+}
+
+input {
+    /*Preenchimento de linha*/
+    display: block; 
+
+    /*Margem*/
+    margin: auto;
+    margin-bottom: 1em; /* Adicionando margem padrão para todos os inputs */
+
+    /*largura e altura*/
+    width: 60%;
+    height: 20px;
+
+    /*borda*/
+    border: 1px solid rgb(54, 54, 228);
+
+    /*Alinhamento de texto*/
+    text-align: left;
+}
+
+input:focus{
+    /*borda*/
+    border: 2px solid rgb(54, 54, 228);
+    outline:none;
+}
+
+label{
+    /*espessura da fonte*/
+    font-weight: bold;
+        /*margem*/
+    margin-left: 20%;
+}
+
+#estado {
+    /*margem*/
+    margin-bottom: 1em !important; /* Forçando a margem para ter prioridade */
+}
+
+h1 {
+    /*alinhamento de texto*/
+    text-align: center;
+
+    /*margem*/
+    margin: 20px;
+}
+
+#cadastrar {
+    /*margem*/
+    margin-left: 135px;
+    margin-bottom: 2em;
+
+    /*alinhamento de texto*/
+    text-align: center;
+
+    /*Largura e altura*/
+    width: 50%;
+    height: 30px;
+
+    /*Cores*/
+    background-color: rgb(54, 54, 228);
+    color: white;
+
+    /*borda*/
+    border-radius: 15px;
+}
